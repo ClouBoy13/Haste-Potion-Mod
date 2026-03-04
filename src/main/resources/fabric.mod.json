@@ -1,0 +1,41 @@
+{
+	"schemaVersion": 1,
+	"id": "haste_pot",
+	"version": "${version}",
+	"name": "Haste Pot",
+	"description": "This is an example description! Tell everyone what your mod is about!",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/haste_pot/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"github.clouboy13.haste_pot.HastePot"
+		],
+		"client": [
+			"github.clouboy13.haste_pot.HastePotClient"
+		],
+		"fabric-datagen": [
+			"github.clouboy13.haste_pot.HastePotDataGenerator"
+		]
+	},
+	"mixins": [
+		"haste_pot.mixins.json",
+		{
+			"config": "haste_pot.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.21.10",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
